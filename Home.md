@@ -4,8 +4,8 @@ BRASS needs cytoband file to run pcf function in copynumber.
 This data is accessible for many species from UCSC:
 
 Select the relevant species and build, along with the fields indicated below.
-![[https://github.com/sb43/copynumber/wiki/images/cytoband.png|alt=cytoband]]
-
+[[https://github.com/sb43/copynumber/wiki/images/cytoband.png|alt=cytoband]]
+[[https://github.com/cancerit/BRASS/wiki/images/ucscCentTelTables.png|alt=ucscCentTelTables]]
 Warning: please make sure that the chromosome nomenclature is identical to the header in bam file else edit the file to match with bam header.
 
 Provide resulting file to -cytoband option in brass.
