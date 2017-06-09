@@ -1,6 +1,6 @@
 Welcome to the copynumber wiki!
 ## ## How to generate cytoband file:
-BRASS needs cytoband file to run pcf function in copynumber.
+Copynumber needs cytoband file to run pcf function.
 This data is accessible for many species from UCSC:
 
 Select the relevant species and build, along with the fields indicated below.
