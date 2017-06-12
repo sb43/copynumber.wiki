@@ -2,7 +2,7 @@ pcf function `copynumber` package  needs cytoband file to run it in species agno
 This data is accessible for many species from UCSC:
 Select the relevant species and build, along with the fields indicated below.
 
-[[https://github.com/cb43/copynumber/wiki/images/cytoband.png|alt=cytoband]]
+[[https://github.com/sb43/copynumber/wiki/images/cytoband.png|alt=cytoband]]
 
 
 `Warning`: please make sure that the chromosome nomenclature is identical to one in input data frame file else edit the file to match with bam header.
