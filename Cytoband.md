@@ -1,4 +1,4 @@
-pcf function `copynumber` package  needs cytoband file to run it in species agnostic manner.
+pcf function in `copynumber` package  needs cytoband file to run it in species agnostic manner.
 This data is accessible for many species from UCSC:
 Select the relevant species and build, along with the fields indicated below.
 
@@ -7,7 +7,7 @@ Select the relevant species and build, along with the fields indicated below.
 
 `Warning`: please make sure that the chromosome nomenclature is identical to one in input data frame file else edit the file to match with bam header.
  
-Provide resulting file to -cytoband option in brass.
+Provide resulting file to the function as an additional argument (pcf(..,cytoband=<FILE>,..).
  
 Example file format:
 
