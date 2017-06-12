@@ -5,7 +5,7 @@ Select the relevant species and build, along with the fields indicated below.
 [[https://github.com/sb43/copynumber/wiki/images/cytoband.png|alt=cytoband]]
 
 
-`Warning`: please make sure that the chromosome nomenclature is identical to one in input data frame file else edit the file to match with bam header.
+`Warning`: please make sure that the chromosome nomenclature is identical to one in input data frame file else edit the file to match.
  
 Provide resulting file to the function as an additional argument (pcf(..,cytoband=<FILE>,..).
  
